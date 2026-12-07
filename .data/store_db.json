@@ -1,0 +1,432 @@
+{
+  "schema_version": 2,
+  "users": [],
+  "categories": [
+    {
+      "id": 1,
+      "slug": "dresses",
+      "name": "Dresses",
+      "description": "Architectural draped silk midi silhouettes and structured wool-crepe tailoring.",
+      "product_count": 2
+    },
+    {
+      "id": 2,
+      "slug": "electronics",
+      "name": "Electronics",
+      "description": "Brushed titanium ANC acoustics, sapphire wearables, and milled Hi-Fi hardware.",
+      "product_count": 3
+    },
+    {
+      "id": 3,
+      "slug": "living",
+      "name": "Living & Lighting",
+      "description": "Smoked European oak seating and hand-spun unlacquered brass fixtures.",
+      "product_count": 2
+    },
+    {
+      "id": 4,
+      "slug": "objects",
+      "name": "Objects",
+      "description": "Honed Roman travertine vessels and CNC-machined architectural timepieces.",
+      "product_count": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "slug": "celine-draped-silk-dress",
+      "sku": "AN-DRS-01",
+      "name": "Celine Draped Silk Midi Dress",
+      "category": "dresses",
+      "category_name": "Dresses",
+      "price": 680,
+      "short_description": "Bias-cut 22-momme mulberry silk midi dress with hand-pinned architectural waist pleats.",
+      "description": "Cut on a true bias from heavyweight 22-momme mulberry silk satin with a structured wrap bodice and asymmetric cascading hem. Lined in breathable cupro for effortless evening movement.",
+      "image_url": "/src/assets/images/product_silk_dress_1796635125140.jpg",
+      "material": "100% 22-Momme Mulberry Silk, Cupro Lining",
+      "dimensions": "Sizes XS, S, M, L · Center back length 124 cm",
+      "origin": "Como & Milan, Italy",
+      "lead_time": "Ships in 24 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": true,
+      "variants": [
+        {
+          "id": 101,
+          "sku": "AN-DRS-01-IVR-S",
+          "name": "Champagne Ivory · Size S",
+          "finish_hex": "#DFD3BE",
+          "price_delta": 0,
+          "stock_quantity": 9
+        },
+        {
+          "id": 102,
+          "sku": "AN-DRS-01-IVR-M",
+          "name": "Champagne Ivory · Size M",
+          "finish_hex": "#DFD3BE",
+          "price_delta": 0,
+          "stock_quantity": 7
+        },
+        {
+          "id": 103,
+          "sku": "AN-DRS-01-OBS-S",
+          "name": "Obsidian Noir · Size S",
+          "finish_hex": "#191A1D",
+          "price_delta": 20,
+          "stock_quantity": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "noir-wool-blazer-dress",
+      "sku": "AN-DRS-02",
+      "name": "Noir Wool Wrap Blazer Dress",
+      "category": "dresses",
+      "category_name": "Dresses",
+      "price": 540,
+      "short_description": "Tailored Italian virgin wool-crepe wrap dress anchored with a brushed brass clasp.",
+      "description": "Precision-tailored from double-faced Italian virgin wool crepe featuring sharp peak lapels, canvassed shoulders, and a solid brushed-brass waist buckle.",
+      "image_url": "/src/assets/images/product_blazer_dress_1796635124659.jpg",
+      "material": "100% Virgin Wool Crepe, Solid Brass Hardware",
+      "dimensions": "Sizes XS, S, M, L · Length 92 cm",
+      "origin": "Antwerp Studio",
+      "lead_time": "Ships in 24 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": true,
+      "variants": [
+        {
+          "id": 201,
+          "sku": "AN-DRS-02-BLK-S",
+          "name": "Midnight Wool · Size S",
+          "finish_hex": "#141518",
+          "price_delta": 0,
+          "stock_quantity": 10
+        },
+        {
+          "id": 202,
+          "sku": "AN-DRS-02-BLK-M",
+          "name": "Midnight Wool · Size M",
+          "finish_hex": "#141518",
+          "price_delta": 0,
+          "stock_quantity": 8
+        },
+        {
+          "id": 203,
+          "sku": "AN-DRS-02-SLT-M",
+          "name": "Charcoal Slate · Size M",
+          "finish_hex": "#3A3D44",
+          "price_delta": 0,
+          "stock_quantity": 6
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "nord-titanium-anc-headphones",
+      "sku": "AN-ELC-03",
+      "name": "Nord Titanium ANC Headphones",
+      "category": "electronics",
+      "category_name": "Electronics",
+      "price": 490,
+      "short_description": "Brushed Grade-5 titanium wireless headphones with 40mm beryllium drivers and adaptive ANC.",
+      "description": "Engineered with CNC-milled titanium yokes, lambskin memory-foam ear cushions, adaptive hybrid noise cancellation, and 44-hour lossless USB-C & Bluetooth 5.4 playback.",
+      "image_url": "/src/assets/images/product_anc_headphones_1796635125228.jpg",
+      "material": "Grade-5 Titanium, Aniline Lambskin, Memory Foam",
+      "dimensions": "Weight 295 g · 40mm Beryllium Dynamic Drivers",
+      "origin": "Struer, Denmark",
+      "lead_time": "Ships in 24 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": true,
+      "variants": [
+        {
+          "id": 301,
+          "sku": "AN-ELC-03-TIT",
+          "name": "Brushed Titanium / Black Lambskin",
+          "finish_hex": "#8C8E94",
+          "price_delta": 0,
+          "stock_quantity": 14
+        },
+        {
+          "id": 302,
+          "sku": "AN-ELC-03-OBS",
+          "name": "Anodized Obsidian / Charcoal",
+          "finish_hex": "#1B1D21",
+          "price_delta": 30,
+          "stock_quantity": 9
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chronos-sapphire-smartwatch",
+      "sku": "AN-ELC-04",
+      "name": "Chronos Sapphire Smartwatch",
+      "category": "electronics",
+      "category_name": "Electronics",
+      "price": 620,
+      "short_description": "44mm bead-blasted titanium wearable with domed sapphire AMOLED crystal and 12-day battery.",
+      "description": "Combines horological case geometry with dual-frequency GPS, continuous biometric telemetry, contactless NFC, and a scratch-proof sapphire crystal display.",
+      "image_url": "/src/assets/images/product_smartwatch_gadget_1796635125056.jpg",
+      "material": "DLC Titanium Case, Sapphire Crystal, FKM Strap",
+      "dimensions": "44 × 10.4 mm · 5 ATM Water Resistance",
+      "origin": "Zurich & Shenzhen",
+      "lead_time": "Ships in 24 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": true,
+      "variants": [
+        {
+          "id": 401,
+          "sku": "AN-ELC-04-BLK",
+          "name": "DLC Matte Black · 44mm",
+          "finish_hex": "#191A1D",
+          "price_delta": 0,
+          "stock_quantity": 11
+        },
+        {
+          "id": 402,
+          "sku": "AN-ELC-04-SLV",
+          "name": "Raw Brushed Titanium · 42mm",
+          "finish_hex": "#9DA0A6",
+          "price_delta": -20,
+          "stock_quantity": 7
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "aura-milled-desktop-speaker",
+      "sku": "AN-ELC-05",
+      "name": "Aura Milled Speaker & Qi2 Dock",
+      "category": "electronics",
+      "category_name": "Electronics",
+      "price": 440,
+      "short_description": "Machined solid aluminum wireless studio monitor paired with a 15W magnetic Qi2 charging base.",
+      "description": "CNC-milled from a single billet of acoustic-grade aluminum to eliminate cabinet resonance. Integrates a bi-amplified ribbon tweeter, Wi-Fi AirPlay 2, and a flush Qi2 wireless charging pad.",
+      "image_url": "/src/assets/images/product_wireless_speaker_1796635125821.jpg",
+      "material": "CNC 6061 Aluminum, Woven Acoustic Textile",
+      "dimensions": "18 × 26 × 14 cm · 120W Class-D Bi-Amp",
+      "origin": "Eindhoven, Netherlands",
+      "lead_time": "Limited Run · 6 units left",
+      "availability_label": "Limited Run",
+      "in_stock": true,
+      "featured": true,
+      "variants": [
+        {
+          "id": 501,
+          "sku": "AN-ELC-05-GRY",
+          "name": "Space Gray Anodized + Qi2 Base",
+          "finish_hex": "#575A61",
+          "price_delta": 0,
+          "stock_quantity": 6
+        },
+        {
+          "id": 502,
+          "sku": "AN-ELC-05-BLK",
+          "name": "Stealth Obsidian + Qi2 Base",
+          "finish_hex": "#16171A",
+          "price_delta": 25,
+          "stock_quantity": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "soren-lounge-chair",
+      "sku": "AN-LIV-06",
+      "name": "Soren Lounge Chair",
+      "category": "living",
+      "category_name": "Living & Lighting",
+      "price": 1480,
+      "short_description": "Mortise-and-tenon smoked European oak frame upholstered in natural Belgian bouclé.",
+      "description": "Constructed from kiln-dried European oak joined with exposed wedged mortise-and-tenon rails and upholstered in heavyweight undyed Belgian wool bouclé.",
+      "image_url": "/src/assets/images/product_lounge_chair_1796631316623.jpg",
+      "material": "Smoked European Oak, Belgian Wool Bouclé",
+      "dimensions": "74 × 81 × 71 cm · Seat height 37 cm",
+      "origin": "Aarhus, Denmark",
+      "lead_time": "Ships in 48 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": false,
+      "variants": [
+        {
+          "id": 601,
+          "sku": "AN-LIV-06-SMK",
+          "name": "Smoked Oak / Chalk Bouclé",
+          "finish_hex": "#4A3A2C",
+          "price_delta": 0,
+          "stock_quantity": 8
+        },
+        {
+          "id": 602,
+          "sku": "AN-LIV-06-ASH",
+          "name": "Natural Ash / Oat Linen",
+          "finish_hex": "#C9B99F",
+          "price_delta": -80,
+          "stock_quantity": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "aurelia-dome-pendant",
+      "sku": "AN-LIV-07",
+      "name": "Aurelia Dome Pendant",
+      "category": "living",
+      "category_name": "Living & Lighting",
+      "price": 640,
+      "short_description": "Hand-spun brushed brass shade paired with a carved Spanish alabaster diffuser.",
+      "description": "Turned on a traditional metal-spinning lathe from solid 2mm brass sheet and hand-brushed to a satin matte patina with a 2700K Spanish alabaster diffuser.",
+      "image_url": "/src/assets/images/product_brass_pendant_1796631316604.jpg",
+      "material": "Unlacquered Brushed Brass, Spanish Alabaster",
+      "dimensions": "Ø 42 × 28 cm · 2.5 m braided cord",
+      "origin": "Milan, Italy",
+      "lead_time": "Ships in 48 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": false,
+      "variants": [
+        {
+          "id": 701,
+          "sku": "AN-LIV-07-BRS",
+          "name": "Brushed Brass / Warm Alabaster",
+          "finish_hex": "#C9A96E",
+          "price_delta": 0,
+          "stock_quantity": 14
+        },
+        {
+          "id": 702,
+          "sku": "AN-LIV-07-BRZ",
+          "name": "Aged Bronze / Warm Alabaster",
+          "finish_hex": "#574838",
+          "price_delta": 45,
+          "stock_quantity": 6
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "tivoli-travertine-pair",
+      "sku": "AN-OBJ-08",
+      "name": "Tivoli Travertine Pair",
+      "category": "objects",
+      "category_name": "Objects",
+      "price": 390,
+      "short_description": "Lathe-turned unsealed Roman travertine pedestal bowl and architectural carafe.",
+      "description": "Quarried in Tivoli and turned from solid blocks of porous silver-beige travertine, preserving raw geological stratification.",
+      "image_url": "/src/assets/images/product_travertine_vessel_1796631316220.jpg",
+      "material": "Solid Honed Roman Travertine",
+      "dimensions": "Bowl Ø 24 × 17 cm · Carafe Ø 13 × 29 cm",
+      "origin": "Tivoli, Italy",
+      "lead_time": "Limited Run · 6 pairs left",
+      "availability_label": "Limited Run",
+      "in_stock": true,
+      "featured": false,
+      "variants": [
+        {
+          "id": 801,
+          "sku": "AN-OBJ-08-TRV",
+          "name": "Raw Roman Travertine (Pair)",
+          "finish_hex": "#D4C7B4",
+          "price_delta": 0,
+          "stock_quantity": 6
+        },
+        {
+          "id": 802,
+          "sku": "AN-OBJ-08-SLV",
+          "name": "Silver Veined Travertine (Pair)",
+          "finish_hex": "#A7A198",
+          "price_delta": 35,
+          "stock_quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "arc-desk-timepiece",
+      "sku": "AN-OBJ-09",
+      "name": "Arc Desk Timepiece",
+      "category": "objects",
+      "category_name": "Objects",
+      "price": 320,
+      "short_description": "CNC-milled anodized aluminum and solid brushed brass silent quartz desk clock.",
+      "description": "Precision-machined from 6061 architectural aluminum with a solid brass weighted plinth and anti-reflective mineral glass lens.",
+      "image_url": "/src/assets/images/product_desk_clock_1796631317225.jpg",
+      "material": "Anodized Aluminum, Brushed Brass, Mineral Glass",
+      "dimensions": "11.5 × 12.8 × 4.2 cm · Weight 940 g",
+      "origin": "Pforzheim, Germany",
+      "lead_time": "Ships in 24 hours",
+      "availability_label": "In Stock",
+      "in_stock": true,
+      "featured": false,
+      "variants": [
+        {
+          "id": 901,
+          "sku": "AN-OBJ-09-BLK",
+          "name": "Matte Obsidian / Brushed Brass",
+          "finish_hex": "#1C1C1A",
+          "price_delta": 0,
+          "stock_quantity": 15
+        },
+        {
+          "id": 902,
+          "sku": "AN-OBJ-09-SLV",
+          "name": "Raw Anodized Silver / Brass",
+          "finish_hex": "#B8B8B2",
+          "price_delta": 0,
+          "stock_quantity": 9
+        }
+      ]
+    }
+  ],
+  "carts": {},
+  "payment_intents": [],
+  "orders": [
+    {
+      "order_number": "ORD-1042",
+      "status": "PREPARING",
+      "status_label": "Order #ORD-1042 Confirmed — Preparing Shipment",
+      "customer_name": "Clara Lindqvist",
+      "email": "clara@studio-lindqvist.dk",
+      "phone": "+45 31 48 92 10",
+      "address": "Bredgade 45, 3. th",
+      "city": "Copenhagen",
+      "postal_code": "1260",
+      "payment_method": "CARD",
+      "payment_status": "PAID",
+      "transaction_id": "TXN-STRIPE-98241A",
+      "payment_summary": "Visa •••• 4242 (Verified)",
+      "subtotal": 1170,
+      "shipping_fee": 0,
+      "total": 1170,
+      "created_at": "2026-12-06T14:22:00.000Z",
+      "estimated_dispatch": "Dispatches within 24 hours via DHL Express",
+      "items": [
+        {
+          "id": 1,
+          "product_name": "Celine Draped Silk Midi Dress",
+          "variant_name": "Champagne Ivory · Size S",
+          "sku": "AN-DRS-01-IVR-S",
+          "unit_price": 680,
+          "quantity": 1,
+          "line_total": 680
+        },
+        {
+          "id": 2,
+          "product_name": "Nord Titanium ANC Headphones",
+          "variant_name": "Brushed Titanium / Black Lambskin",
+          "sku": "AN-ELC-03-TIT",
+          "unit_price": 490,
+          "quantity": 1,
+          "line_total": 490
+        }
+      ]
+    }
+  ],
+  "nextUserId": 1,
+  "nextCartItemId": 10,
+  "nextOrderSeq": 1043
+}

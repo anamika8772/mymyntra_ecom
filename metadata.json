@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Nord",
+  "description": "Curated architectural furniture, lighting, and tactile home objects storefront powered by React and Django REST architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
